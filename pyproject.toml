@@ -1,0 +1,27 @@
+[project]
+name = "tiling-emojis"
+version = "0.1.0"
+description = "Tiling animated emojis"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Zulko" }]
+dependencies = ["moviepy", "gizeh", "numpy"]
+
+[project.urls]
+Homepage = "https://github.com/zulko/tiling-emojis"
+Repository = "https://github.com/zulko/tiling-emojis"
+
+[project.optional-dependencies]
+dev = ["ruff", "pre-commit"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 88
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
