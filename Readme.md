@@ -32,7 +32,7 @@ uv run tiling-gifs/rotating_squares/rotating_squares.py
 ```
 
 The [script](tiling-gifs/rotating_squares/rotating_squares.py) generates the following GIF:
-<div style="text-align: center; line-height: 0; font-size: 0;">
+<div align="center">
   <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="64" height="64">
 </div>
 
@@ -60,7 +60,7 @@ uv run tiling-gifs/three_squares/three_squares.py
 ```
 
 The [script](tiling-gifs/three_squares/three_squares.py) generates the following GIF:
-<div style="text-align: center; line-height: 0; font-size: 0;">
+<div align="center">
   <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="64" height="64">
 </div>
 
