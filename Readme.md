@@ -4,7 +4,7 @@ This repository contains the code for animated square GIFs that loop perfectly, 
 
 All GIFs are optimized to be under 128k in 64x64 resolution, which enables to upload them to Slack where they can be tiled:
 
-<div style="text-align: center; line-height: 0; font-size: 0;">
+<div align="center">
  <img src="docs/slack-screenshot.jpeg" alt="Slack tiling" width="250" />
 </div>
 
