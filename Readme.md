@@ -25,6 +25,35 @@ brew install cairo ffmpeg gifsicle
 
 ## Previews
 
+# Recombinating Slack logos
+
+```bash
+uv run tiling-gifs/slacks/slacks.py
+```
+
+The [script](tiling-gifs/slacks/slacks.py) generates the following GIF:
+<div align="center">
+  <img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="64" height="64">
+</div>
+
+Which once tiled on a 4x4 grid looks like this:
+
+
+<div align="center">
+  <div>
+    <img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top"><img src="tiling-gifs/slacks/slacks.gif" alt="Slack logos" width="32" height="32" align="top">
+  </div>
+</div>
+
 ### Rotating squares
 
 ```bash
@@ -53,7 +82,7 @@ Which once tiled on a 4x4 grid looks like this:
   </div>
 </div>
 
-### Example 2: three squares
+### Three squares
 
 ```bash
 uv run tiling-gifs/three_squares/three_squares.py
