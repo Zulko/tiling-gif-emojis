@@ -4,7 +4,7 @@ This repository contains the code for animated square GIFs that loop perfectly, 
 
 All GIFs are optimized to be under 128k in 64x64 resolution, which enables to upload them to Slack where they can be tiled:
 
-<div style="text-align: center; line-height: 0; font-size: 0;">
+<div align="center">
  <img src="docs/slack-screenshot.jpeg" alt="Slack tiling" width="250" />
 </div>
 
@@ -23,42 +23,62 @@ You may need the following system dependencies depending on the gifs you want to
 brew install cairo ffmpeg gifsicle
 ```
 
-## Example 1: rotating squares
+## Previews
+
+### Rotating squares
 
 ```bash
 uv run tiling-gifs/rotating_squares/rotating_squares.py
 ```
 
 The [script](tiling-gifs/rotating_squares/rotating_squares.py) generates the following GIF:
-<div style="text-align: center; line-height: 0; font-size: 0;">
+<div align="center">
   <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="64" height="64">
 </div>
 
 Which once tiled on a 4x4 grid looks like this:
 
-<div style="text-align: center; line-height: 0; font-size: 0;">
-  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><br>
-  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><br>
-  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><br>
-  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><br>
+<div align="center">
+  <div>
+    <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32" align="top">
+  </div>
 </div>
 
-## Example 2: three squares
+### Example 2: three squares
 
 ```bash
 uv run tiling-gifs/three_squares/three_squares.py
 ```
 
 The [script](tiling-gifs/three_squares/three_squares.py) generates the following GIF:
-<div style="text-align: center; line-height: 0; font-size: 0;">
+<div align="center">
   <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="64" height="64">
 </div>
 
 Which once tiled on a 4x4 grid looks like this:
 
-<div style="text-align: center; line-height: 0; font-size: 0;">
-  <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><br>
-  <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><br>
-  <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><br>
-  <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32"><br>
+<div align="center">
+  <div>
+    <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top">
+  </div>
+  <div>
+    <img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top"><img src="tiling-gifs/three_squares/three_squares.gif" alt="Three squares" width="32" height="32" align="top">
+  </div>
 </div>
+
+###
