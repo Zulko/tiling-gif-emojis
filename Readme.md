@@ -1,27 +1,44 @@
-# Tiling animated emojis
+# Tiling GIF emojis
 
-This project contains the code for several animated 16x16 emojis that loop perfectly and tile perfectly in a grid, and can be uploaded to Slack.
+This repository contains the code for animated square GIFs that loop perfectly, tile perfectly in a grid.
 
-### Install (uv)
+All GIFs are optimized to be under 128k in 64x64 resolution, which enables to upload them to Slack where they can be tiled:
+
+<div style="text-align: center; line-height: 0; font-size: 0;">
+ <img src="docs/slack-screenshot.jpeg" alt="Slack tiling" width="250" />
+</div>
+
+## Setup
+
+Install uv:
 
 ```bash
 brew install uv  # or: curl -LsSf https://astral.sh/uv/install.sh | sh
 uv sync          # add --extra dev for dev deps
 ```
 
-System deps (required by gizeh/moviepy):
+You may need the following system dependencies depending on the gifs you want to generate:
 
 ```bash
-brew install cairo pkg-config ffmpeg
+brew install cairo ffmpeg gifsicle
 ```
 
-Then run the scripts in the `tiling-gifs` directory to generate the GIFs
-
-### Pre-commit
+## Example 1: rotating squares
 
 ```bash
-uvx pre-commit install
-uvx pre-commit run --all-files
+uv run tiling-gifs/rotating_squares/rotating_squares.py
 ```
 
-CI runs pre-commit on push/PR via `.github/workflows/pre-commit.yml`.
+The [script](tiling-gifs/rotating_squares/rotating_squares.py) generates the following GIF:
+<div style="text-align: center; line-height: 0; font-size: 0;">
+  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="64" height="64">
+</div>
+
+Which once tiled on a 4x4 grid looks like this:
+
+<div style="text-align: center; line-height: 0; font-size: 0;">
+  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><br>
+  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><br>
+  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><br>
+  <img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><img src="tiling-gifs/rotating_squares/rotating_squares.gif" alt="Rotating squares" width="32" height="32"><br>
+</div>
