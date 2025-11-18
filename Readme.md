@@ -1,8 +1,6 @@
 # Tiling GIF emojis
 
-This repository contains the code for animated square GIFs that loop perfectly in time, and tile perfectly in a grid.
-
-All GIFs are optimized to be under 128k in 64x64 resolution, so they can be uploa to Slack where they can be tiled:
+Scripts producing GIFs that loop perfectly, tile perfectly in a grid, and are valid Slack emojis (under 128kb at 64x64 resolution):
 
 <div align="center">
  <img src="docs/slack-screenshot.jpeg" alt="Slack tiling" width="250" />
@@ -10,21 +8,16 @@ All GIFs are optimized to be under 128k in 64x64 resolution, so they can be uplo
 
 ## Setup
 
-Install uv:
-
 ```bash
+# You may need the following binary dependencies:
+brew install cairo ffmpeg gifsicle
+
+# use uv to install the python dependencies
 brew install uv  # or: curl -LsSf https://astral.sh/uv/install.sh | sh
 uv sync          # add --extra dev for dev deps
 ```
 
-You may need the following system dependencies depending on the gifs you want to generate:
-
-```bash
-brew install cairo ffmpeg gifsicle
-```
-
 ## Previews
-
 
 ### Wavy steps pattern
 
