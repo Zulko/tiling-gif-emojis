@@ -1,4 +1,4 @@
-"""Tiled three-squares animation using Gizeh and MoviePy (modern API).
+"""Tiled three-squares animation using Gizeh and MoviePy.
 
 This module reproduces the classic three-squares tiling animation and updates
 the implementation to use MoviePy v2-style APIs (with_fps, effects), clearer

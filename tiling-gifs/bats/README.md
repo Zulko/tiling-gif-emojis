@@ -1,1 +1,0 @@
-Bat GIF source: http://carlswebgraphics.com/halloween-graphics-5.html

@@ -1,4 +1,4 @@
-"""Tiled Slack-style logo animation using Gizeh and MoviePy (modern API).
+"""Tiled Slack-style logo animation using Gizeh and MoviePy.
 
 This module creates an animation inspired by the Slack logo's rotating
 four-color L-shaped elements. Each L-shape rotates and translates in a

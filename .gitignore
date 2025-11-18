@@ -104,4 +104,4 @@ site/
 # Large scratch assets not meant for git history
 sandbox/
 # Temporary intermediate GIFs used by scripts
-.temp.gif
+.temp.*
