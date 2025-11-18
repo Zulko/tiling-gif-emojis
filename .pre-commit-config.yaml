@@ -17,5 +17,3 @@ repos:
       - id: check-merge-conflict
       - id: check-yaml
       - id: check-toml
-
-
