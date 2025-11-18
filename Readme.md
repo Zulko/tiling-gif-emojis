@@ -190,3 +190,5 @@ When the GIF is tiled, it reveals many little zeldas advancing through a forest,
     <img src="tiling-gifs/pushing_big_rocks/pushing_big_rocks.gif" alt="Pushing big rocks" width="32" height="32" align="top"><img src="tiling-gifs/pushing_big_rocks/pushing_big_rocks.gif" alt="Pushing big rocks" width="32" height="32" align="top"><img src="tiling-gifs/pushing_big_rocks/pushing_big_rocks.gif" alt="Pushing big rocks" width="32" height="32" align="top"><img src="tiling-gifs/pushing_big_rocks/pushing_big_rocks.gif" alt="Pushing big rocks" width="32" height="32" align="top">
   </div>
 </div>
+
+From each little zelda's perspective, they are achieving a lot, but their collective work cancels out and the rocks are going nowhere. It's an allegory.
