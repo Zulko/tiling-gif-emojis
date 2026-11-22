@@ -13,6 +13,8 @@ Run this module as a script to render 'test-full.gif' and a reduced
 """
 
 import os
+import subprocess
+import sys
 from pathlib import Path
 
 import gizeh as gz
@@ -270,3 +272,8 @@ resized_scene = scene.resized(width=64).with_effects([MultiplySpeed(105 / 120)])
 
 resized_scene.with_fps(24).write_gif(str(_FULL_GIF))
 os.system(f'gifsicle -i "{_FULL_GIF}" -O2 -o "{_OPT_GIF}" --colors 8')
+# Drop frames evenly until the GIF is under Slack's 128KB emoji limit.
+subprocess.run(
+    [sys.executable, str(_HERE.parent / "fit_gif_size.py"), str(_OPT_GIF)],
+    check=True,
+)

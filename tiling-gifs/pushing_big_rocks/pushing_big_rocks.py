@@ -13,6 +13,8 @@ Overview:
 """
 
 import os
+import subprocess
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -143,3 +145,8 @@ scene = CompositeVideoClip([bg, *all_clips], use_bgclip=True).with_duration(time
 # Render and optimize the GIF
 scene.resized(width=64).with_fps(25).write_gif(str(_FULL_GIF))
 os.system(f'gifsicle -i "{_FULL_GIF}" -O2 -o "{_OPT_GIF}" --colors 64')
+# Drop frames evenly until the GIF is under Slack's 128KB emoji limit.
+subprocess.run(
+    [sys.executable, str(_HERE.parent / "fit_gif_size.py"), str(_OPT_GIF)],
+    check=True,
+)
