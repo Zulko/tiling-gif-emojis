@@ -114,7 +114,7 @@ final_clip.resized(width=64).write_gif(str(_FULL_GIF), fps=25)
 
 # Optimize with gifsicle
 os.system(f'gifsicle -i "{_FULL_GIF}" -O -o "{_OPT_GIF}" --colors 32')
-# Drop frames evenly until the GIF is under Slack's 128KB emoji limit.
+# Drop frames evenly until the GIF fits the 124,000-byte target.
 subprocess.run(
     [sys.executable, str(_HERE.parent / "fit_gif_size.py"), str(_OPT_GIF)],
     check=True,

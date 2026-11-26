@@ -1,6 +1,6 @@
 # Tiling GIF emojis
 
-Scripts producing GIFs that loop perfectly, tile perfectly in a grid, and are valid Slack emojis (under 128kb at 64x64 resolution):
+Scripts producing GIFs that loop perfectly, tile perfectly in a grid, and are valid Slack emojis (at most 124,000 bytes at 64x64 resolution):
 
 <div align="center">
  <img src="docs/slack-screenshot.jpeg" alt="Slack tiling" width="250" />

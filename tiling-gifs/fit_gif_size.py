@@ -1,6 +1,6 @@
 """Shrink a GIF under Slack's emoji size limit by lowering its frame rate.
 
-Slack custom emoji need to be under 128KB. The tiling GIFs are already
+We target 124,000 bytes to leave room below Slack's 128KB limit. The GIFs are already
 64x64. When one is still too big, this script keeps fewer frames, spaced
 evenly across the loop, and shows each kept frame for a little longer.
 The loop takes the same amount of time; the motion is just sampled less
@@ -18,8 +18,8 @@ import sys
 import tempfile
 from pathlib import Path
 
-# File sizes use binary kilobytes: 128KB is 128 * 1024 bytes.
-SLACK_EMOJI_MAX_BYTES = 128 * 1024
+# Use decimal kilobytes for a conservative target below Slack's limit.
+SLACK_EMOJI_MAX_BYTES = 124_000
 
 
 def even_frame_indexes(frame_count, keep_count):
@@ -137,7 +137,7 @@ def fit_gif_under_limit(gif_path, max_bytes=SLACK_EMOJI_MAX_BYTES):
 
     Args:
         gif_path: GIF to rewrite in place.
-        max_bytes: Largest allowed file size. Defaults to 128KB.
+        max_bytes: Largest allowed file size. Defaults to 124,000 bytes.
 
     Returns:
         tuple: ``(frame_count, size_in_bytes)`` of the GIF after the fit.

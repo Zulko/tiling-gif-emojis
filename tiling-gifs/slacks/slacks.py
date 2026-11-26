@@ -201,7 +201,7 @@ all_scenes = concatenate_videoclips(
 resized_scene = all_scenes.resized(width=64).with_effects([MultiplySpeed(105 / 240)])
 resized_scene.with_fps(25).write_gif(str(_FULL_GIF))
 os.system(f'gifsicle -i "{_FULL_GIF}" -O2 -o "{_OPT_GIF}" --colors 128')
-# Drop frames evenly until the GIF is under Slack's 128KB emoji limit.
+# Drop frames evenly until the GIF fits the 124,000-byte target.
 subprocess.run(
     [sys.executable, str(_HERE.parent / "fit_gif_size.py"), str(_OPT_GIF)],
     check=True,
